@@ -9,9 +9,12 @@ public class Main {
         slist.addFirst("Safa");
         slist.addFirst("Batool");
         slist.addLast("Shahad");
-        System.out.println(slist.getFirst());
-        System.out.println(slist.getLast());
+        slist.addLast("Aisha");
+//  safa alanood arwa shahd
+        System.out.println(slist.getFirst());//batool
+        System.out.println(slist.getLast());//aisha
         slist.removeFirst();
+        slist.removeLast();
         slist.display();
 
 
