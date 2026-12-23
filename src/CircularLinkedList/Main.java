@@ -15,7 +15,7 @@ public class Main {
         clist.display();  // 20--> 10--> 30--> go first 20
         clist.rotate();
         clist.display(); // 10 -->30 -->20 -->  go first 10
-
+//"ldf"
 
 
     }
